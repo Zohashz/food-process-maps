@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Collection centres,Raw milk,Receive & test,Pasteurized milk,Retailers
+Packaging vendors,Bottles & caps,Standardize & homogenize,Cream,Distributors
+Chemical suppliers,CIP chemicals,Pasteurize & cool,Batch records,QA & auditors
+Utilities,"Steam, water, power",Fill & dispatch,By-products & waste,Waste handler
