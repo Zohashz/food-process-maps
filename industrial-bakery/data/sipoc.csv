@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Flour mills,Flour,Sift & mix,Bread & biscuits,Retailers
+Ingredient vendors,"Yeast, fat, sugar",Form & proof,Returns,Quality team
+Packaging vendors,Film & cartons,Bake & cool,Waste & COPQ data,Management
+Utilities,"Gas, water, power",Detect & pack,Dough scrap for reuse,Mixing

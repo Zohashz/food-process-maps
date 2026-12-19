@@ -1,0 +1,6 @@
+activity,Production,QC Lab,Maintenance,QA Manager
+Ingredient approval,I,R,,A
+Baking CCP monitoring,R,C,I,A
+Giveaway control,A/R,C,C,I
+Waste recording,A/R,I,,C
+Metal detector verification,R,I,C,A

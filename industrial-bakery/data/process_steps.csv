@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Ingredient reception,PRP,Supplier certificate
+2,Sifting,OPRP,Sieve intact
+3,Weighing & mixing,OPRP,Recipe and allergens
+4,Dividing & forming,PRP,Target dough weight
+5,Proofing,PRP,"Time, humidity"
+6,Baking,CCP1,Validated core temperature
+7,Cooling,OPRP,Hygienic area
+8,Metal detection,CCP2,Test pieces rejected
+9,Packing & labelling,OPRP,"Weight, allergen label"
