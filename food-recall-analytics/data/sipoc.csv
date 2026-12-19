@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+openFDA,Recall reports,Extract & clean,Clean dataset,Analysts
+FDA,Classification (I–III),Classify,Hazard categories,QA teams
+Analyst,Keyword rules,Model,Dashboard,Managers
+Tools,"Python, Power BI",Publish,Insights,Portfolio readers

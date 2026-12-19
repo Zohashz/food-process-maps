@@ -1,0 +1,6 @@
+activity,Analyst,QA Reviewer,Manager
+Data extraction,A/R,I,I
+Hazard rules,R,C,A
+Category validation,C,R,A
+Dashboard design,R,C,A
+Refresh & publish,A/R,I,I

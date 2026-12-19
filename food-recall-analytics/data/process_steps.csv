@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Extract openFDA reports,Data,Food Enforcement data
+2,Clean records,Data,"Dates, duplicates, text"
+3,Group into events,Data,Records vs events
+4,Classify hazard,Model,From recall reason text
+5,Validate categories,Check,Manual sample review
+6,Build data model,Report,Power BI
+7,Calculate measures,Report,DAX
+8,Publish four pages,Report,Overview to colour
+9,Refresh & monitor,Check,Unclassified reasons
