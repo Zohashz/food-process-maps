@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Raw milk reception,CCP1,Antibiotic test: negative
+2,Filtration & clarification,OPRP,Filter intact
+3,Chilling & raw storage,PRP,<= 6 °C
+4,Standardization,PRP,Fat target per SKU
+5,Homogenization,PRP,Pressure per SOP
+6,HTST pasteurization,CCP2,>= 72 °C for >= 15 s
+7,Cooling,OPRP,<= 4 °C
+8,Filling & sealing,OPRP,Seal integrity
+9,Cold storage & dispatch,PRP,<= 4 °C

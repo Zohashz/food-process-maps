@@ -1,0 +1,7 @@
+activity,Production,QC Lab,Maintenance,Supply,QA Manager
+Raw milk acceptance,I,R,,C,A
+Production planning,A/R,I,C,C,I
+CCP monitoring,R,C,I,,A
+Deviation & product hold,R,R,C,I,A
+Equipment calibration,I,C,R,,A
+Batch release,I,R,,I,A
