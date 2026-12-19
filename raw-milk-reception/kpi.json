@@ -1,0 +1,10 @@
+{
+ "headline": "2,600 samples \u00b7 26.0% rejected (simulated data)",
+ "steps": {
+  "3": "12.3% arrive above 8 \u00b0C",
+  "4": "21 positive samples (0.8%)",
+  "5": "41 added-water, 21 neutralizer flags",
+  "6": "15.0% over bacterial count limit",
+  "7": "26.0% of samples rejected"
+ }
+}
