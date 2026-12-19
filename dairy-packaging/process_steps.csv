@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Product from pasteurizer,PRP,Temperature per specification
+2,Line CIP verification,OPRP,Rinse free of residue
+3,Packaging material check,PRP,Clean and intact
+4,Filling,PRP,Volume within tolerance
+5,Sealing & capping,OPRP,Seal integrity
+6,Date & lot coding,OPRP,Correct and legible
+7,Batch QC test,PRP,"pH, fat, taste, odour"
+8,Case packing,PRP,Count per case
+9,Cold storage,PRP,<= 4 °C

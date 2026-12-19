@@ -1,0 +1,9 @@
+{
+ "headline": "OEE 84.1% \u00b7 215 h downtime, of which mechanical failure 66 h (simulated data)",
+ "steps": {
+  "1": "24.4 h downtime: raw material shortage",
+  "2": "47.7 h downtime: CIP / cleaning",
+  "4": "30.9 h downtime: changeover / format change",
+  "7": "18.4% of batches out of spec; 12.1 h downtime: quality hold"
+ }
+}

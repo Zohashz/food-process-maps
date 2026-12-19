@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Processing area,Pasteurized product,Clean & set up,Packed product,Distribution
+Packaging vendors,"Bottles, caps, film",Fill & seal,Batch records,QA & auditors
+Chemical suppliers,CIP chemicals,Code & test,OEE & downtime data,Management
+Utilities,"Water, air, power",Pack & store,Waste,Waste handler

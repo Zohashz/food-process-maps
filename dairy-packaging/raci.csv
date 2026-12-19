@@ -1,0 +1,6 @@
+activity,Production,QC Lab,Maintenance,QA Manager
+CIP verification,R,C,I,A
+Line setup,A/R,I,C,I
+Batch QC testing,I,R,,A
+Downtime response,A,I,R,I
+Batch release,I,R,,A
