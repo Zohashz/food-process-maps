@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Pigment suppliers,Colour raw materials,Weigh & dissolve,Colorant batches,Food plants
+Carrier suppliers,Carriers,Filter & dry,Certificates,QA & auditors
+Packaging vendors,Drums & liners,Sieve & test,LIMS data,QC analysts
+Utilities,"Steam, air, power",Pack & release,Rework & waste,Production

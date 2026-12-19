@@ -1,0 +1,6 @@
+activity,Production,QC Lab,Purchasing,QA Manager
+Supplier approval,I,C,R,A
+Colour measurement,I,R,,A
+SPC review,C,R,,A
+Off-shade investigation,R,R,C,A
+Batch release,I,R,,A

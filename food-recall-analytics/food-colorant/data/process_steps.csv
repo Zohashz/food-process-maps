@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Raw material reception,OPRP,"Certificate, heavy metals"
+2,Weighing & dissolving,PRP,Recipe per batch
+3,Filtration,OPRP,Filter intact
+4,Spray drying,PRP,Outlet temperature per SOP
+5,Sieving & magnet,OPRP,Screen and magnet intact
+6,Colour QC,PRP,ΔE00 <= 1.5
+7,Strength test,PRP,Within specification
+8,Metal detection,CCP1,Test pieces rejected
+9,Packing & release,PRP,Label and lot record
