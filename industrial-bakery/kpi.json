@@ -1,0 +1,11 @@
+{
+ "headline": "357 t waste \u00b7 total cost of poor quality \u20ac1.28M (simulated data)",
+ "steps": {
+  "3": "56.5 t waste (start-up & changeover)",
+  "4": "106.6 t waste (scrap, off-weight dough)",
+  "6": "106.8 t waste (burnt, raw, misshapen)",
+  "7": "40.2 t waste (broken product)",
+  "8": "9.7 t waste (detector & vision rejects)",
+  "9": "37.1 t waste (underweight, seal, label)"
+ }
+}
