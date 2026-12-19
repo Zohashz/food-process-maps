@@ -1,0 +1,11 @@
+{
+ "headline": "OEE 84.7% \u00b7 215 h downtime, of which mechanical failure 64 h (simulated data)",
+ "steps": {
+  "1": "20.2 h intake delay; 13.6% of lots >12.5% moisture",
+  "4": "Average roast 205 \u00b0C",
+  "5": "32.4 h cooling-cycle downtime",
+  "6": "55.7% of lots score 80+",
+  "7": "32.9 h grinder changeover",
+  "8": "44.8 h sealing faults"
+ }
+}

@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Green coffee reception,OPRP,"Moisture, OTA certificate"
+2,Cleaning & destoning,OPRP,Stones removed
+3,Green storage,PRP,Dry and ventilated
+4,Roasting,OPRP,Time-temperature profile
+5,Cooling,PRP,Cooled promptly
+6,Cupping QC,PRP,Specialty: 80+ points
+7,Grinding,PRP,Particle size per SKU
+8,Packing & degassing valve,PRP,Seal integrity
+9,Metal detection,CCP1,Test pieces rejected

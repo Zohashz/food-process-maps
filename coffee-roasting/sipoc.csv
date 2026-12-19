@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Importers,Green coffee,Receive & clean,Roasted coffee,Cafés
+Packaging vendors,Bags & valves,Roast & cool,Cupping scores,QA team
+Equipment vendors,Spare parts,Grind & pack,OEE & downtime data,Management
+Utilities,"Gas, power, air",Check & dispatch,Chaff & rejects,Waste handler
