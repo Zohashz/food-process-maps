@@ -1,0 +1,10 @@
+step,name,control,limit
+1,Tanker arrival & ID check,PRP,Seal and documents
+2,Sampling,PRP,Representative sample
+3,Temperature check,OPRP,<= 8 °C
+4,Antibiotic screening,CCP1,Negative
+5,Adulteration screening,OPRP,"Freezing point, pH, acidity"
+6,Composition & microbiology,PRP,Per lab specification
+7,"Accept, hold or reject",PRP,All results recorded
+8,Unloading & filtration,OPRP,Filter intact
+9,Chilled raw storage,PRP,Per site specification

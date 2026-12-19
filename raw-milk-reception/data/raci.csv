@@ -1,0 +1,6 @@
+activity,Reception,QC Lab,Procurement,QA Manager
+Tanker sampling,C,R,I,A
+Antibiotic screening,I,R,I,A
+Load accept or reject,R,R,I,A
+Supplier follow-up,I,C,R,A
+Lab equipment calibration,I,R,,A

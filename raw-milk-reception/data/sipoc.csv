@@ -1,0 +1,5 @@
+Suppliers,Inputs,Process,Outputs,Customers
+Collection centres,Raw milk,Receive & sample,Accepted milk,Processing
+Transporters,Tanker & documents,Screen,Rejected loads,Suppliers
+Lab suppliers,Test kits,Decide,Lab records,QA & auditors
+Utilities,"Cooling, water",Unload & store,Centre scorecard,Procurement
